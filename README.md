@@ -58,5 +58,5 @@
 ---
 
 ## 📫 Aloqa
-@abdulla_ilhomjonov
+
 LinkedIn yoki Telegram orqali yozing, tanishishdan xursand bo'laman.
